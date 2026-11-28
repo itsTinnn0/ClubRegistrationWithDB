@@ -62,16 +62,16 @@ namespace ClubRegistrationWithDB
             this.lblStudentID.AutoSize = true;
             this.lblStudentID.Location = new System.Drawing.Point(18, 29);
             this.lblStudentID.Name = "lblStudentID";
-            this.lblStudentID.Size = new System.Drawing.Size(59, 14);
+            this.lblStudentID.Size = new System.Drawing.Size(68, 15);
             this.lblStudentID.TabIndex = 0;
             this.lblStudentID.Text = "Student ID:";
             // 
             // lblLastName
             // 
             this.lblLastName.AutoSize = true;
-            this.lblLastName.Location = new System.Drawing.Point(18, 73);
+            this.lblLastName.Location = new System.Drawing.Point(418, 27);
             this.lblLastName.Name = "lblLastName";
-            this.lblLastName.Size = new System.Drawing.Size(58, 14);
+            this.lblLastName.Size = new System.Drawing.Size(64, 15);
             this.lblLastName.TabIndex = 4;
             this.lblLastName.Text = "Last name:";
             // 
@@ -80,7 +80,7 @@ namespace ClubRegistrationWithDB
             this.lblFirstName.AutoSize = true;
             this.lblFirstName.Location = new System.Drawing.Point(191, 29);
             this.lblFirstName.Name = "lblFirstName";
-            this.lblFirstName.Size = new System.Drawing.Size(61, 14);
+            this.lblFirstName.Size = new System.Drawing.Size(67, 15);
             this.lblFirstName.TabIndex = 6;
             this.lblFirstName.Text = "First Name:";
             // 
@@ -89,7 +89,7 @@ namespace ClubRegistrationWithDB
             this.lblMiddleName.AutoSize = true;
             this.lblMiddleName.Location = new System.Drawing.Point(418, 73);
             this.lblMiddleName.Name = "lblMiddleName";
-            this.lblMiddleName.Size = new System.Drawing.Size(69, 14);
+            this.lblMiddleName.Size = new System.Drawing.Size(79, 15);
             this.lblMiddleName.TabIndex = 8;
             this.lblMiddleName.Text = "Middle name:";
             // 
@@ -98,7 +98,7 @@ namespace ClubRegistrationWithDB
             this.lblAge.AutoSize = true;
             this.lblAge.Location = new System.Drawing.Point(18, 117);
             this.lblAge.Name = "lblAge";
-            this.lblAge.Size = new System.Drawing.Size(28, 14);
+            this.lblAge.Size = new System.Drawing.Size(33, 15);
             this.lblAge.TabIndex = 10;
             this.lblAge.Text = "Age:";
             // 
@@ -107,16 +107,16 @@ namespace ClubRegistrationWithDB
             this.lblGender.AutoSize = true;
             this.lblGender.Location = new System.Drawing.Point(191, 73);
             this.lblGender.Name = "lblGender";
-            this.lblGender.Size = new System.Drawing.Size(42, 14);
+            this.lblGender.Size = new System.Drawing.Size(48, 15);
             this.lblGender.TabIndex = 12;
             this.lblGender.Text = "Gender:";
             // 
             // lblProgram
             // 
             this.lblProgram.AutoSize = true;
-            this.lblProgram.Location = new System.Drawing.Point(418, 29);
+            this.lblProgram.Location = new System.Drawing.Point(18, 71);
             this.lblProgram.Name = "lblProgram";
-            this.lblProgram.Size = new System.Drawing.Size(50, 14);
+            this.lblProgram.Size = new System.Drawing.Size(54, 15);
             this.lblProgram.TabIndex = 2;
             this.lblProgram.Text = "Program:";
             // 
@@ -124,35 +124,35 @@ namespace ClubRegistrationWithDB
             // 
             this.txtStudentID.Location = new System.Drawing.Point(18, 47);
             this.txtStudentID.Name = "txtStudentID";
-            this.txtStudentID.Size = new System.Drawing.Size(150, 20);
+            this.txtStudentID.Size = new System.Drawing.Size(150, 22);
             this.txtStudentID.TabIndex = 1;
             // 
             // txtLastName
             // 
-            this.txtLastName.Location = new System.Drawing.Point(18, 91);
+            this.txtLastName.Location = new System.Drawing.Point(418, 45);
             this.txtLastName.Name = "txtLastName";
-            this.txtLastName.Size = new System.Drawing.Size(150, 20);
+            this.txtLastName.Size = new System.Drawing.Size(168, 22);
             this.txtLastName.TabIndex = 5;
             // 
             // txtFirstName
             // 
             this.txtFirstName.Location = new System.Drawing.Point(194, 45);
             this.txtFirstName.Name = "txtFirstName";
-            this.txtFirstName.Size = new System.Drawing.Size(154, 20);
+            this.txtFirstName.Size = new System.Drawing.Size(154, 22);
             this.txtFirstName.TabIndex = 7;
             // 
             // txtMiddleName
             // 
             this.txtMiddleName.Location = new System.Drawing.Point(418, 91);
             this.txtMiddleName.Name = "txtMiddleName";
-            this.txtMiddleName.Size = new System.Drawing.Size(180, 20);
+            this.txtMiddleName.Size = new System.Drawing.Size(168, 22);
             this.txtMiddleName.TabIndex = 9;
             // 
             // txtAge
             // 
             this.txtAge.Location = new System.Drawing.Point(18, 135);
             this.txtAge.Name = "txtAge";
-            this.txtAge.Size = new System.Drawing.Size(100, 20);
+            this.txtAge.Size = new System.Drawing.Size(100, 22);
             this.txtAge.TabIndex = 11;
             // 
             // cboGender
@@ -160,10 +160,11 @@ namespace ClubRegistrationWithDB
             this.cboGender.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboGender.Items.AddRange(new object[] {
             "Male",
-            "Female"});
+            "Female",
+            "Badap"});
             this.cboGender.Location = new System.Drawing.Point(194, 89);
             this.cboGender.Name = "cboGender";
-            this.cboGender.Size = new System.Drawing.Size(150, 22);
+            this.cboGender.Size = new System.Drawing.Size(150, 23);
             this.cboGender.TabIndex = 13;
             // 
             // cboProgram
@@ -175,9 +176,9 @@ namespace ClubRegistrationWithDB
             "BS in Information Systems",
             "BS in Computer Engineering",
             "BS in Hospitality Management"});
-            this.cboProgram.Location = new System.Drawing.Point(418, 47);
+            this.cboProgram.Location = new System.Drawing.Point(18, 89);
             this.cboProgram.Name = "cboProgram";
-            this.cboProgram.Size = new System.Drawing.Size(180, 22);
+            this.cboProgram.Size = new System.Drawing.Size(150, 23);
             this.cboProgram.TabIndex = 3;
             // 
             // btnRegister
@@ -226,7 +227,7 @@ namespace ClubRegistrationWithDB
             this.grpMember.Controls.Add(this.txtAge);
             this.grpMember.Controls.Add(this.lblGender);
             this.grpMember.Controls.Add(this.cboGender);
-            this.grpMember.Font = new System.Drawing.Font("Times New Roman", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.grpMember.Font = new System.Drawing.Font("Times New Roman", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.grpMember.Location = new System.Drawing.Point(12, 12);
             this.grpMember.Name = "grpMember";
             this.grpMember.Size = new System.Drawing.Size(640, 185);
